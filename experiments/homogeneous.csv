@@ -1,0 +1,9 @@
+recording_id,file_path,duration_s
+short-01,../audio/dataset/short-01.wav,11.727500
+short-02,../audio/dataset/short-02.wav,11.877875
+short-03,../audio/dataset/short-03.wav,12.915250
+short-04,../audio/dataset/short-04.wav,11.263875
+short-05,../audio/dataset/short-05.wav,11.276063
+short-06,../audio/dataset/short-06.wav,12.339125
+short-07,../audio/dataset/short-07.wav,12.325688
+short-08,../audio/dataset/short-08.wav,12.137562

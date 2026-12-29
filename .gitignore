@@ -1,0 +1,32 @@
+# Локальные инструменты и окружения
+.venv/
+venv/
+.stage0_tools/
+.models/
+.stage5/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Модели, входные аудиозаписи и полученные данные
+audio/*
+!audio/README.md
+results/*
+!results/README.md
+graphs/*.png
+graphs/*.svg
+graphs/**/*.png
+graphs/**/*.svg
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.safetensors
+*.bin
+
+# Личные материалы отчёта и конфигурация
+*.pdf
+*.docx
+report/verification_log.txt
+.env
+.env.*
